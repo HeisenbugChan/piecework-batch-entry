@@ -1,0 +1,34 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv-win/
+venv/
+.pytest_cache/
+.coverage
+
+# PyInstaller Packaging Artifacts
+build/
+dist/
+*.egg-info/
+
+# Runtime State, Logs & Data
+logs/
+state/
+backup/
+data/*.json
+*.log
+*.log.old
+*.db
+*.db-journal
+
+# Local Secrets & OS Artifacts
+.env
+.env.*
+*:Zone.Identifier
+NUL
+.DS_Store
+Thumbs.db
+~$*.xlsx
+.~*.xlsx
